@@ -18,9 +18,9 @@
   <clipPath id="bar"><rect x="24" y="56" width="292" height="10" rx="5"/></clipPath>
   <rect x="24" y="56" width="292" height="10" rx="5" fill="#21262D"/>
   <g clip-path="url(#bar)">
-    <rect x="24.00" y="56" width="116.59" height="10" fill="#3178c6"/>
-    <rect x="140.59" y="56" width="71.17" height="10" fill="#f1e05a"/>
-    <rect x="211.77" y="56" width="41.71" height="10" fill="#fcb32c"/>
+    <rect x="24.00" y="56" width="116.61" height="10" fill="#3178c6"/>
+    <rect x="140.61" y="56" width="71.17" height="10" fill="#f1e05a"/>
+    <rect x="211.78" y="56" width="41.70" height="10" fill="#fcb32c"/>
     <rect x="253.48" y="56" width="36.07" height="10" fill="#7355dd"/>
     <rect x="289.55" y="56" width="16.87" height="10" fill="#e34c26"/>
     <rect x="306.41" y="56" width="9.59" height="10" fill="#663399"/>
