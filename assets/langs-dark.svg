@@ -18,12 +18,12 @@
   <clipPath id="bar"><rect x="24" y="56" width="292" height="10" rx="5"/></clipPath>
   <rect x="24" y="56" width="292" height="10" rx="5" fill="#21262D"/>
   <g clip-path="url(#bar)">
-    <rect x="24.00" y="56" width="116.61" height="10" fill="#3178c6"/>
-    <rect x="140.61" y="56" width="71.17" height="10" fill="#f1e05a"/>
-    <rect x="211.78" y="56" width="41.70" height="10" fill="#fcb32c"/>
-    <rect x="253.48" y="56" width="36.07" height="10" fill="#7355dd"/>
-    <rect x="289.55" y="56" width="16.87" height="10" fill="#e34c26"/>
-    <rect x="306.41" y="56" width="9.59" height="10" fill="#663399"/>
+    <rect x="24.00" y="56" width="116.62" height="10" fill="#3178c6"/>
+    <rect x="140.62" y="56" width="71.16" height="10" fill="#f1e05a"/>
+    <rect x="211.79" y="56" width="41.70" height="10" fill="#fcb32c"/>
+    <rect x="253.49" y="56" width="36.07" height="10" fill="#7355dd"/>
+    <rect x="289.55" y="56" width="16.86" height="10" fill="#e34c26"/>
+    <rect x="306.42" y="56" width="9.58" height="10" fill="#663399"/>
   </g>
   <g class="fade" style="animation-delay:0s">
     <circle cx="29" cy="94" r="5" fill="#3178c6"/>
