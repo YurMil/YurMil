@@ -18,27 +18,27 @@
   <clipPath id="bar"><rect x="24" y="56" width="292" height="10" rx="5"/></clipPath>
   <rect x="24" y="56" width="292" height="10" rx="5" fill="#21262D"/>
   <g clip-path="url(#bar)">
-    <rect x="24.00" y="56" width="116.62" height="10" fill="#3178c6"/>
-    <rect x="140.62" y="56" width="71.14" height="10" fill="#f1e05a"/>
-    <rect x="211.76" y="56" width="41.68" height="10" fill="#fcb32c"/>
-    <rect x="253.44" y="56" width="36.05" height="10" fill="#7355dd"/>
-    <rect x="289.49" y="56" width="16.86" height="10" fill="#e34c26"/>
-    <rect x="306.35" y="56" width="9.65" height="10" fill="#663399"/>
+    <rect x="24.00" y="56" width="116.13" height="10" fill="#3178c6"/>
+    <rect x="140.13" y="56" width="70.83" height="10" fill="#f1e05a"/>
+    <rect x="210.96" y="56" width="41.51" height="10" fill="#fcb32c"/>
+    <rect x="252.46" y="56" width="35.90" height="10" fill="#7355dd"/>
+    <rect x="288.36" y="56" width="18.03" height="10" fill="#e34c26"/>
+    <rect x="306.39" y="56" width="9.61" height="10" fill="#663399"/>
   </g>
   <g class="fade" style="animation-delay:0s">
     <circle cx="29" cy="94" r="5" fill="#3178c6"/>
     <text x="40" y="98" font-size="13" fill="#E6EDF3">TypeScript</text>
-    <text x="158" y="98" font-size="12" fill="#8B949E" text-anchor="end">39.9%</text>
+    <text x="158" y="98" font-size="12" fill="#8B949E" text-anchor="end">39.8%</text>
   </g>
   <g class="fade" style="animation-delay:0.08s">
     <circle cx="175" cy="94" r="5" fill="#f1e05a"/>
     <text x="186" y="98" font-size="13" fill="#E6EDF3">JavaScript</text>
-    <text x="304" y="98" font-size="12" fill="#8B949E" text-anchor="end">24.4%</text>
+    <text x="304" y="98" font-size="12" fill="#8B949E" text-anchor="end">24.3%</text>
   </g>
   <g class="fade" style="animation-delay:0.16s">
     <circle cx="29" cy="122" r="5" fill="#fcb32c"/>
     <text x="40" y="126" font-size="13" fill="#E6EDF3">MDX</text>
-    <text x="158" y="126" font-size="12" fill="#8B949E" text-anchor="end">14.3%</text>
+    <text x="158" y="126" font-size="12" fill="#8B949E" text-anchor="end">14.2%</text>
   </g>
   <g class="fade" style="animation-delay:0.24s">
     <circle cx="175" cy="122" r="5" fill="#7355dd"/>
@@ -48,7 +48,7 @@
   <g class="fade" style="animation-delay:0.32s">
     <circle cx="29" cy="150" r="5" fill="#e34c26"/>
     <text x="40" y="154" font-size="13" fill="#E6EDF3">HTML</text>
-    <text x="158" y="154" font-size="12" fill="#8B949E" text-anchor="end">5.8%</text>
+    <text x="158" y="154" font-size="12" fill="#8B949E" text-anchor="end">6.2%</text>
   </g>
   <g class="fade" style="animation-delay:0.4s">
     <circle cx="175" cy="150" r="5" fill="#663399"/>
